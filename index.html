@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="styles.css" />
+	<title>Document</title>
+</head>
+<body>
+	<main>
+		<div class="buttonsBox">
+			<button id="libras">
+				<img src="resources/ico-libras.png" alt="Ferramenta Libras" />
+			</button>
+			<button id="aumentar-texto">
+				<img src="resources/ico-amais.png" title="Ferramenta Aumentar Texto" />
+			</button>
+			<button id="diminuir-texto">
+				<img src="resources/ico-amenos.png" title="Ferramenta Diminuir Texto" />
+			</button>
+			<button id="alternar-contraste">
+				<img src="resources/ico-altocontraste.png" title="Ferramenta Alto Contraste" />
+			</button>
+			<button id="preto-e-branco">
+				<img src="resources/ico-pretobranco.png" title="Ferramenta Preto e Branco" />
+			</button>
+			<button id="comando-de-voz">
+				<img src="resources/ico-voz.png" title="Ferramenta Comando de Voz" />
+			</button>
+		</div>
+
+        <div class="content">
+            <h1>Testando Ferramentas ACD</h1>
+            <p>Testando link <a href="">clique aqui</a></p>
+        </div>
+
+        <div class="gallery">
+            <img src="resources/disabled.png"/>
+            <img src="resources/deafness.png" />
+            <img src="resources/brain.png" />
+            <img src="resources/sign-language.png" />
+            <img src="resources/walking-stick.png" />
+            <img src="resources/braile.png" />
+        </div>
+    </main>
+
+    <div ww class="enabled">
+
+    <div ww-access-button class="active"></div>
+    <div ww-plugin-wrapper>
+        <div class="ww-plugin-top-wrapper">
+        </div>
+    </div>
+
+	<script src="scripts.js"></script>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>
+        new window.VLibras.Widget('https://vlibras.gov.br/app');
+    </script>
+</body>
+</html>
